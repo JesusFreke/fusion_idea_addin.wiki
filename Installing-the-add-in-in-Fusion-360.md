@@ -1,4 +1,4 @@
-As of version 0.6 of the [fusionIdea plugin](https://github.com/JesusFreke/fusionIdea) for IDEA/PyCharm, a Fusion 360 add-in is required in order to directly run or debug scripts from IDEA/PyCharm.
+As of version 0.6 of the [fusion_idea plugin](https://github.com/JesusFreke/fusionIdea) for IDEA/PyCharm, a Fusion 360 add-in is required in order to directly run or debug scripts from IDEA/PyCharm.
 
 The easiest way to install it is to use Jerome Briot's [GitHubToFusion360 tool](https://apps.autodesk.com/FUSION/en/Detail/Index?id=789800822168335025).
 
